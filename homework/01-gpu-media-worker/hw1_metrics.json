@@ -1,0 +1,115 @@
+{
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "gpu": "L40S",
+  "size": "512x512",
+  "startup_s": 129.0,
+  "ready_wait_s": 5.442,
+  "price_per_hour_usd": 0.7492,
+  "api_price_usd": 0.04,
+  "latency_s": [
+    6.321,
+    2.357,
+    2.391,
+    2.494,
+    2.391,
+    2.368,
+    2.491,
+    2.429,
+    2.415,
+    2.408
+  ],
+  "median_latency_s": 2.412,
+  "cost": {
+    "marginal_compute_usd": 0.0005019516765965156,
+    "fixed_run_usd": 0.027978822175546703,
+    "projected_compute_usd_per_asset": {
+      "1": 0.028480773852143218,
+      "10": 0.0032998338941511857,
+      "100": 0.0007817398983519827,
+      "1000": 0.0005299304987720624
+    },
+    "breakeven_assets": 1
+  },
+  "assets": [
+    {
+      "file": "card_01.png",
+      "bytes": 385314,
+      "sha256": "8b2d52a3088d6c90d56a93bdf09d039f9cfd37669dcc0d36fd367a9936964c63",
+      "index": 1,
+      "latency_s": 6.321,
+      "prompt": "Cozy holiday greeting card illustration of a tiny adorable black-and-tan Cavapoo puppy with glossy curly black fur, floppy feathered black ears, warm chestnut-tan eyebrows, tan muzzle, tan chest markings, and tan paws, sitting on a cream knitted blanket beside a glowing fireplace and red stockings, warm golden bokeh lights, painterly storybook style"
+    },
+    {
+      "file": "card_02.png",
+      "bytes": 342045,
+      "sha256": "b87adf89815d98fe0bf86fd0ca81e85b6117215a3cadb8b12f0b6350c67df456",
+      "index": 2,
+      "latency_s": 2.357,
+      "prompt": "Festive holiday gift card of a tiny adorable black-and-tan Cavapoo puppy with glossy curly black fur, floppy feathered black ears, warm chestnut-tan eyebrows, tan muzzle, tan chest markings, and tan paws, wearing a tiny red velvet Santa hat with white fluffy trim, peeking out of a wrapped green gift box with a gold ribbon, soft studio lighting"
+    },
+    {
+      "file": "card_03.png",
+      "bytes": 377187,
+      "sha256": "2fca2016dccfac855cc709d4b9c7ef1308ba80f9e75c69211ab64d5be14e9909",
+      "index": 3,
+      "latency_s": 2.391,
+      "prompt": "Winter wonderland holiday card of a tiny adorable black-and-tan Cavapoo puppy with glossy curly black fur, floppy feathered black ears, warm chestnut-tan eyebrows, tan muzzle, tan chest markings, and tan paws, sitting in soft freshly fallen snow wearing a miniature plaid scarf, pine trees with twinkling fairy lights behind, warm cinematic glow"
+    },
+    {
+      "file": "card_04.png",
+      "bytes": 393498,
+      "sha256": "14d7af6d3440df082ec8eaf4050a062ddfa4bc52c5ecefee7767d989d2e4405e",
+      "index": 4,
+      "latency_s": 2.494,
+      "prompt": "Warm holiday greeting card of a tiny adorable black-and-tan Cavapoo puppy with glossy curly black fur, floppy feathered black ears, warm chestnut-tan eyebrows, tan muzzle, tan chest markings, and tan paws, curled up in front of a decorated Christmas tree with golden ornaments and wrapped presents, cozy indoor lighting, crisp digital illustration"
+    },
+    {
+      "file": "card_05.png",
+      "bytes": 372091,
+      "sha256": "34951c8e50a511b780cb31c229cd5319d3d7ddbfb7982133452ab0d70a8dc91f",
+      "index": 5,
+      "latency_s": 2.391,
+      "prompt": "Playful holiday card of a tiny adorable black-and-tan Cavapoo puppy with glossy curly black fur, floppy feathered black ears, warm chestnut-tan eyebrows, tan muzzle, tan chest markings, and tan paws, tilting its head next to a plate of gingerbread cookies and a steaming mug of hot cocoa on a rustic wooden table, warm festive atmosphere"
+    },
+    {
+      "file": "card_06.png",
+      "bytes": 364686,
+      "sha256": "9f30624686b6cc24013c52230bf3e210e9de4e581fe6aaf3f1faefce96be501b",
+      "index": 6,
+      "latency_s": 2.368,
+      "prompt": "Whimsical holiday gift card of a tiny adorable black-and-tan Cavapoo puppy with glossy curly black fur, floppy feathered black ears, warm chestnut-tan eyebrows, tan muzzle, tan chest markings, and tan paws, sitting inside a vintage red wooden sled surrounded by pine cones, holly berries, and soft snowfall, storybook watercolor and gouache style"
+    },
+    {
+      "file": "card_07.png",
+      "bytes": 324131,
+      "sha256": "bdfd05cd8df0ec894da09b3f936fe21ccad3fe03f21124ab5122ce4877b6c0ab",
+      "index": 7,
+      "latency_s": 2.491,
+      "prompt": "Cozy Christmas Eve card of a tiny adorable black-and-tan Cavapoo puppy with glossy curly black fur, floppy feathered black ears, warm chestnut-tan eyebrows, tan muzzle, tan chest markings, and tan paws, sitting on a window seat looking out at a starry snowy night sky, candlelit lantern beside it, warm amber indoor glow"
+    },
+    {
+      "file": "card_08.png",
+      "bytes": 365050,
+      "sha256": "e7849bee82b14dfb32c33c04ab5349cc0550cca4eee9630beb5e542dac889862",
+      "index": 8,
+      "latency_s": 2.429,
+      "prompt": "Cheerful holiday card of a tiny adorable black-and-tan Cavapoo puppy with glossy curly black fur, floppy feathered black ears, warm chestnut-tan eyebrows, tan muzzle, tan chest markings, and tan paws, wearing reindeer antler headband and a cozy red sweater, sitting on a woven rug with twinkling string lights, crisp studio portrait"
+    },
+    {
+      "file": "card_09.png",
+      "bytes": 331793,
+      "sha256": "35d7482d6ed46396188c839a4cb569368046d3f55f6b644f7ba7ec9788a0e683",
+      "index": 9,
+      "latency_s": 2.415,
+      "prompt": "Festive New Year holiday card of a tiny adorable black-and-tan Cavapoo puppy with glossy curly black fur, floppy feathered black ears, warm chestnut-tan eyebrows, tan muzzle, tan chest markings, and tan paws, sitting beside a golden sparkler glow and champagne-gold ribbons on a dark velvet backdrop, joyful warm bokeh"
+    },
+    {
+      "file": "card_10.png",
+      "bytes": 465870,
+      "sha256": "5e0dccdbdcb17762b23876783edab862b3196ef0e577dbf747ddbfd8c6c72840",
+      "index": 10,
+      "latency_s": 2.408,
+      "prompt": "Classic holiday postcard of a tiny adorable black-and-tan Cavapoo puppy with glossy curly black fur, floppy feathered black ears, warm chestnut-tan eyebrows, tan muzzle, tan chest markings, and tan paws, sitting happily next to a miniature snowman wearing a red scarf in a sunlit snowy garden, charming storybook illustration"
+    }
+  ]
+}
