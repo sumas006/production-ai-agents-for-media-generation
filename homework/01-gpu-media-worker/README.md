@@ -25,6 +25,14 @@ Full metrics: [hw1_metrics.json](hw1_metrics.json)
 
 ## Sample Outputs
 <p>
-  <img src="samples/card_01.png" width="320" alt="Holiday card 1: puppy by fireplace">
-  <img src="samples/card_02.png" width="320" alt="Holiday card 2: puppy in Santa hat">
+  <img src="samples/card_01.png" width="240" alt="Holiday card 1: puppy by fireplace">
+  <img src="samples/card_02.png" width="240" alt="Holiday card 2: puppy in Santa hat">
+  <img src="samples/card_03.png" width="240" alt="Holiday card 3: puppy in snow with plaid scarf">
+  <img src="samples/card_04.png" width="240" alt="Holiday card 4: puppy by Christmas tree">
+  <img src="samples/card_05.png" width="240" alt="Holiday card 5: puppy with gingerbread and cocoa">
+  <img src="samples/card_06.png" width="240" alt="Holiday card 6: puppy in vintage red sled">
+  <img src="samples/card_07.png" width="240" alt="Holiday card 7: puppy on window seat">
+  <img src="samples/card_08.png" width="240" alt="Holiday card 8: puppy with reindeer antlers">
+  <img src="samples/card_09.png" width="240" alt="Holiday card 9: puppy with New Year sparkler">
+  <img src="samples/card_10.png" width="240" alt="Holiday card 10: puppy beside snowman">
 </p>
