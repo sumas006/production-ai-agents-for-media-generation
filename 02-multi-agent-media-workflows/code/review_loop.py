@@ -145,8 +145,12 @@ def judge_instructions(rubric: Rubric, brief: Brief) -> str:
                 f"- {c.id}: {c.question} (brief {c.brief_field}: {field}). "
                 f"Pass: {c.pass_example}. Fail: {c.fail_example}."
             )
+    keyframe_ids = [c.id for c in rubric.criteria if c.scope == "keyframe"]
     lines.append(
-        "Score each criterion 0, 0.5 or 1. Set assessable=false if the image can't show it."
+        f"Score each criterion 0, 0.5 or 1 (use score=0 if a required element is missing or wrong; "
+        f"only set assessable=false if the image itself is unreadable/corrupted). "
+        f"You MUST return exactly {len(keyframe_ids)} items in criteria using these EXACT id strings "
+        f"(do not split or rename them): {keyframe_ids}."
     )
     lines.append("Reply with JSON only, matching this schema:")
     lines.append(json.dumps(JudgeReply.model_json_schema()))
@@ -321,7 +325,11 @@ def make_agents(model, judge_model) -> tuple[Agent, Agent, Agent]:
         output_type=Plan,
         instructions=(
             "Turn the ad brief into one keyframe prompt and one motion prompt for a 5-second clip. "
-            "Show everything in must_show; nothing in must_not."
+            "Show everything in must_show; nothing in must_not. "
+            "CRITICAL: When must_not forbids readable text, logos, or code, NEVER include the product "
+            "brand name in keyframe_prompt (diffusion models draw brand names as text). Instead describe "
+            "a plain solid-color ceramic coffee mug with zero text or logos, and an unbranded dark matte "
+            "laptop with no lid logo and a dark or softly blurred screen."
         ),
     )
     generator = Agent(
